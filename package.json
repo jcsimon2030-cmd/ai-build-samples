@@ -1,0 +1,11 @@
+{
+  "name": "ai-build-samples",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test 1-worn-answer-checker/test/check.test.ts 2-protocomp-offline-queue/test/outbox.test.ts 3-canon-crimes-script-check/test/script-check.test.mjs",
+    "demo": "node 1-worn-answer-checker/demo.ts",
+    "test:sprites": "python3 -m unittest discover -s 4-vesper-sprite-check/test"
+  }
+}

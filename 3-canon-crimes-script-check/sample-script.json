@@ -1,0 +1,131 @@
+{
+  "episode": 1,
+  "title": "The Lighthouse Clerk 2",
+  "movie_on_trial": "The Lighthouse Clerk 2 (invented for this sample)",
+  "canon_crime": "The clerk never files a form",
+  "real_protagonist": "The night janitor",
+  "verdict": "Guilty",
+  "youtube_title": "Sample episode 1: The Lighthouse Clerk 2 on trial",
+  "youtube_description": "A made-up movie on trial, to show the checker working.",
+  "sources": [
+    "Invented for this sample"
+  ],
+  "sections": [
+    {
+      "id": "cold_open",
+      "type": "scene",
+      "lines": [
+        {
+          "speaker": "bella",
+          "text": "They told me the lighthouse was closed. Nobody told the lighthouse.",
+          "delivery": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "intro",
+      "type": "intro",
+      "lines": [
+        {
+          "speaker": "sarah",
+          "text": "Tonight we put The Lighthouse Clerk 2 on trial. It is a sequel to a movie that never existed, which is the kindest thing you can say about it."
+        },
+        {
+          "speaker": "liam",
+          "text": "I made up both of them this morning."
+        }
+      ]
+    },
+    {
+      "id": "charge_1",
+      "type": "charge",
+      "title": "The clerk never clerks",
+      "lines": [
+        {
+          "speaker": "bella",
+          "text": "Two hours, and nobody files one form."
+        },
+        {
+          "speaker": "sarah",
+          "text": "The first movie was about paperwork. That was the point."
+        },
+        {
+          "speaker": "liam",
+          "text": "I did like the stamp."
+        }
+      ]
+    },
+    {
+      "id": "charge_2",
+      "type": "charge",
+      "title": "The fog has a backstory",
+      "lines": [
+        {
+          "speaker": "sarah",
+          "text": "The fog did not need a childhood."
+        },
+        {
+          "speaker": "bella",
+          "text": "The fog had a better arc than the lead."
+        },
+        {
+          "speaker": "liam",
+          "text": "The fog was robbed."
+        }
+      ]
+    },
+    {
+      "id": "charge_3",
+      "type": "charge",
+      "title": "The boat was right there",
+      "lines": [
+        {
+          "speaker": "liam",
+          "text": "She could have left at any time."
+        },
+        {
+          "speaker": "bella",
+          "text": "The boat had a full tank. They showed us the tank."
+        },
+        {
+          "speaker": "sarah",
+          "text": "Twice."
+        }
+      ]
+    },
+    {
+      "id": "real_protagonist",
+      "type": "monologue",
+      "lines": [
+        {
+          "speaker": "sarah",
+          "text": "It was the night janitor. He mopped every scene and learned something in each one."
+        }
+      ]
+    },
+    {
+      "id": "cowards_cut",
+      "type": "monologue",
+      "lines": [
+        {
+          "speaker": "bella",
+          "text": "Here is the version they were scared to make. One room. One clerk. One very long form."
+        }
+      ]
+    },
+    {
+      "id": "fallout_verdict",
+      "type": "verdict",
+      "lines": [
+        {
+          "speaker": "liam",
+          "text": "Guilty."
+        },
+        {
+          "speaker": "sarah",
+          "text": "Guilty, and the fog walks free."
+        }
+      ]
+    }
+  ]
+}
